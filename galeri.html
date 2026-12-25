@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142b4a">
+  <meta name="description" content="Özel Saraykent Ağız ve Diş Sağlığı Polikliniği fotoğraf galerisi.">
+  <title>Klinik Galerisi | Özel Saraykent</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">İçeriğe geç</a>
+<header class="site-header"><div class="container nav-wrap">
+  <a class="brand" href="index.html"><img src="assets/images/logo.svg" alt=""><span><strong>Özel Saraykent Ağız ve Diş Sağlığı Polikliniği</strong><small>Sincan · Ankara</small></span></a>
+  <nav class="nav-links" data-primary-nav aria-label="Ana menü"><a href="index.html">Ana Sayfa</a><a href="index.html#tedaviler">Tedaviler</a><a href="implant.html">İmplant</a><a href="galeri.html" aria-current="page">Galeri</a><a href="randevu.html">Randevu & Soru Sor</a></nav>
+  <div class="nav-actions"><a class="nav-phone" href="tel:+903125430303">0312 543 03 03</a><a class="button button-primary" href="randevu.html">WhatsApp</a><button class="menu-toggle" type="button" data-menu-toggle aria-label="Menüyü aç" aria-expanded="false">☰</button></div>
+</div></header>
+<main id="main">
+  <section class="page-hero"><div class="container"><div class="eyebrow">Klinikten görüntüler</div><h1>Saraykent fotoğraf galerisi</h1><p class="hero-lead">Kliniğe ait fotoğraflar tek bir akışta görüntülenir. Galeride dış mekân, iç mekân veya ünit şeklinde ayrı kategori ayrımı bulunmaz.</p></div></section>
+  <section><div class="container">
+    <div class="gallery-tools">
+      <div><strong style="display:block;color:var(--navy);font-size:14px;margin-bottom:5px">Yeni fotoğraf ekleyin</strong><p>Fotoğraf seçerek bu cihazda geçici önizleme yapabilirsiniz. Kalıcı yayınlama için dosyayı GitHub galeri klasörüne yüklemek gerekir.</p></div>
+      <label class="upload-label">＋ Fotoğraf seç / önizle<input type="file" accept="image/*" multiple data-gallery-upload aria-label="Galeride önizlemek için fotoğraf seçin"></label>
+    </div>
+    <p class="preview-status" data-gallery-preview-status aria-live="polite"></p>
+    <div class="preview-grid" data-gallery-preview aria-label="Seçilen fotoğrafların geçici önizlemesi"></div>
+    <div style="display:flex;align-items:end;justify-content:space-between;gap:15px;margin:35px 0 17px"><div><div class="section-kicker">Klinik galerisi</div><h2 style="font-size:27px;margin:7px 0 0">Yayınlanan fotoğraflar</h2></div></div>
+    <div class="gallery-grid" data-gallery-grid>
+      <div class="gallery-empty"><div><strong>Henüz fotoğraf eklenmedi.</strong>İlk fotoğrafları assets/gallery klasörüne yükleyip galeri listesini güncelleyin.</div></div>
+    </div>
+    <div class="guide"><h2>Fotoğrafları kalıcı olarak nasıl eklersiniz?</h2><ol>
+      <li>Fotoğrafları mümkünse WebP veya JPG biçiminde hazırlayın. Dosya adlarını kısa ve Türkçe karakter içermeyecek şekilde belirleyin; örneğin <code>klinik-genel-01.webp</code>.</li>
+      <li>GitHub deposunda <code>assets/gallery/</code> klasörünü açın. <strong>Add file → Upload files</strong> ile fotoğrafları bu klasöre yükleyin.</li>
+      <li><code>assets/js/gallery-data.js</code> dosyasını açın ve dizinin içine şu biçimde bir satır ekleyin: <code>{ src: "assets/gallery/klinik-genel-01.webp", alt: "Kliniğin genel görünümü", caption: "Klinikten bir kare" },</code></li>
+      <li><strong>Commit changes</strong> ile kaydedin. GitHub Pages güncellendiğinde fotoğraf galeride görünür.</li>
+    </ol><p class="small-print">Bu sayfadaki dosya seçme alanı yalnızca geçici önizleme yapar; dosyaları sunucuya yüklemez ve kalıcı kaydetmez. Fotoğraf yüklemeden önce kliniğe ait olduğu ve kullanım izninin bulunduğu kontrol edilmelidir. Hasta görüntüleri, kişisel bilgiler, ekran görüntüleri veya sağlık belgesi içeren fotoğrafları izinsiz yayımlamayın.</p></div>
+  </div></section>
+</main>
+<footer class="site-footer"><div class="container"><div class="footer-grid"><div><div class="footer-brand"><img src="assets/images/logo.svg" alt=""><strong>Özel Saraykent Ağız ve Diş Sağlığı Polikliniği</strong></div><p>Saraycık Mahallesi, Uluç Ali Paşa Bulvarı No: 76/E, Sincan / Ankara</p></div><div><h3>Sayfalar</h3><div class="footer-links"><a href="index.html">Ana sayfa</a><a href="implant.html">İmplant</a><a href="randevu.html">Randevu & Soru Sor</a></div></div><div><h3>İletişim</h3><div class="footer-links"><a href="tel:+903125430303">0312 543 03 03</a><a href="https://wa.me/905544660303">WhatsApp 0554 466 03 03</a><a href="https://maps.app.goo.gl/xyutD4Kdm9asoyJF7" target="_blank" rel="noopener">Google Haritalar</a><a href="kvkk.html">Gizlilik / KVKK taslağı</a></div></div></div><div class="footer-bottom"><span>© <span data-year>2026</span> Özel Saraykent</span><span>Bilgilendirme amaçlıdır.</span></div></div></footer>
+<div class="mobile-bar"><a class="wa" href="https://wa.me/905544660303">◉ WhatsApp</a><a class="call" href="tel:+903125430303">☎ Ara</a></div>
+<script src="assets/js/gallery-data.js"></script>
+<script>
+  const grid = document.querySelector('[data-gallery-grid]');
+  const gallery = Array.isArray(window.SARAYKENT_GALLERY) ? window.SARAYKENT_GALLERY : [];
+  if (grid && gallery.length) {
+    grid.replaceChildren();
+    gallery.forEach(item => {
+      const figure = document.createElement('figure'); figure.className = 'photo-card';
+      const img = document.createElement('img'); img.src = item.src; img.alt = item.alt || 'Saraykent klinik fotoğrafı'; img.loading = 'lazy';
+      const caption = document.createElement('figcaption'); caption.textContent = item.caption || item.alt || 'Klinikten bir kare';
+      figure.append(img, caption); grid.append(figure);
+    });
+  }
+</script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
